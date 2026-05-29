@@ -13,16 +13,19 @@ RepoMetrics AI is designed to help developers and recruiters evaluate the health
 - **ML Health Score Algorithm**: Evaluates maintainability using a specialized weighted model.
 - **Premium Dashboard**: A futuristic, glowing UI built with React, featuring animated data visualizations.
 
+## Live Deployment
+
+- **Live Demo (Frontend)**: [https://frontend-phi-tawny-45.vercel.app](https://frontend-phi-tawny-45.vercel.app)
+- **Live API (Backend)**: [https://backend-three-rust-24.vercel.app/api/analyze](https://backend-three-rust-24.vercel.app)
+
 ## Getting Started
 
-### Backend
+### Backend (Local)
 1. `cd backend`
 2. `pip install -r requirements.txt`
 3. `uvicorn main:app --reload`
 
-### Frontend
+### Frontend (Local)
 1. `cd frontend`
 2. `npm install`
 3. `npm run dev`
-
-Navigate to `http://localhost:5173` to experience the dashboard!
