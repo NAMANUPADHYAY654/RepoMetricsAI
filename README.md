@@ -2,10 +2,16 @@
 
 An innovative open-source health and maintainability analyzer. Built with Python (FastAPI), Machine Learning heuristics, and React (Vite).
 
-## Features
-- **GitHub API Integration**: Fetches real-time repository metrics.
-- **ML Health Score**: Calculates a maintainability and health score based on commit activity, issue management, and community engagement.
-- **Premium Dashboard**: A futuristic, glowing UI built with React and Vanilla CSS.
+Created by [@NAMANUPADHYAY654](https://github.com/NAMANUPADHYAY654) as a daily data science and full-stack development project.
+
+## About The Project
+
+RepoMetrics AI is designed to help developers and recruiters evaluate the health of any public GitHub repository instantly. By aggregating data through the GitHub API and running it through a heuristic scoring model, it provides a comprehensive 0-100 "Health Score" alongside actionable insights regarding repository activity, community engagement, and issue management.
+
+### Key Features
+- **GitHub API Integration**: Fetches real-time repository metrics (commits, forks, stars, issues).
+- **ML Health Score Algorithm**: Evaluates maintainability using a specialized weighted model.
+- **Premium Dashboard**: A futuristic, glowing UI built with React, featuring animated data visualizations.
 
 ## Getting Started
 
@@ -19,4 +25,4 @@ An innovative open-source health and maintainability analyzer. Built with Python
 2. `npm install`
 3. `npm run dev`
 
-Navigate to `http://localhost:5173` to use the dashboard!
+Navigate to `http://localhost:5173` to experience the dashboard!
